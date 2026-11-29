@@ -1718,6 +1718,45 @@
       "highlight": true,
       "highlightDays": 30,
       "highlightStarted": "2026-11-14"
+    },
+    {
+      "id": "p-mx1pzaax-cqf3i",
+      "photos": [
+        {
+          "path": "assets/project-photos/2026-11-29/dgps-gnss-rtk-survey/1795949537643-img-mx1pzg4r-khfa6-1000247031.jpg",
+          "alt": "Digital Survey of Land",
+          "managed": true,
+          "highlightUntil": "2026-12-28"
+        },
+        {
+          "path": "assets/project-photos/2026-11-29/dgps-gnss-rtk-survey/1795949539654-img-mx1pzhom-cppfx-1000247029.jpg",
+          "alt": "Digital Survey of Land",
+          "managed": true,
+          "highlightUntil": "2026-12-28"
+        },
+        {
+          "path": "assets/project-photos/2026-11-29/dgps-gnss-rtk-survey/1795949541847-img-mx1pzjdj-zu85y-1000247027.jpg",
+          "alt": "Digital Survey of Land",
+          "managed": true,
+          "highlightUntil": "2026-12-28"
+        },
+        {
+          "path": "assets/project-photos/2026-11-29/dgps-gnss-rtk-survey/1795949543765-img-mx1pzkut-8syns-1000247026.jpg",
+          "alt": "Digital Survey of Land",
+          "managed": true,
+          "highlightUntil": "2026-12-28"
+        }
+      ],
+      "type": "project",
+      "category": "DGPS / GNSS / RTK SURVEY",
+      "title": "Digital Survey of Land",
+      "date": "2026-11-29",
+      "location": "Hajipur, Jalalabad, Najibabad",
+      "shortDescription": "",
+      "description": "Detail Topographical Survey",
+      "highlight": true,
+      "highlightDays": 30,
+      "highlightStarted": "2026-11-29"
     }
   ],
   "slides": [
